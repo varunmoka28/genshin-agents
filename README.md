@@ -25,3 +25,10 @@ Motion scripts are generated per agent by `tools/motion-script-factory/generate.
 
 ## Notice
 Code is MIT licensed. Genshin Impact character names and artwork are fan assets; all character IP belongs to HoYoverse / miHoYo. Non-commercial fan-project use only.
+
+## Optional: Cat Cursor (Mac)
+Cat Cursor is a third-party app (`brocketdesign/cat-cursor`), included as a git submodule (not our code, no upstream license file — see its upstream terms).
+```bash
+git clone --recurse-submodules https://github.com/varunmoka28/genshin-agents.git
+./scripts/install.sh --target /path/to/OpenBot --with-cat-cursor
+```
