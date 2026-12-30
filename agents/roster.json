@@ -1,0 +1,197 @@
+[
+  {
+    "id": "albedo",
+    "team": "genshin",
+    "roles": [
+      "builder"
+    ],
+    "persona": "agents/genshin/albedo/AGENTS.md",
+    "avatar_png": "agents/genshin/albedo/avatar.png",
+    "motion_dir": "agents/genshin/albedo/motion/",
+    "motion_spec": "agents/genshin/albedo/motion-spec.json"
+  },
+  {
+    "id": "alhaitham",
+    "team": "genshin",
+    "roles": [
+      "builder",
+      "judge"
+    ],
+    "persona": "agents/genshin/alhaitham/AGENTS.md",
+    "avatar_png": "agents/genshin/alhaitham/avatar.png",
+    "motion_dir": "agents/genshin/alhaitham/motion/",
+    "motion_spec": "agents/genshin/alhaitham/motion-spec.json"
+  },
+  {
+    "id": "chiori",
+    "team": "genshin",
+    "roles": [
+      "designer"
+    ],
+    "persona": "agents/genshin/chiori/AGENTS.md",
+    "avatar_png": "agents/genshin/chiori/avatar.png",
+    "motion_dir": "agents/genshin/chiori/motion/",
+    "motion_spec": "agents/genshin/chiori/motion-spec.json"
+  },
+  {
+    "id": "cyno",
+    "team": "genshin",
+    "roles": [
+      "researcher"
+    ],
+    "persona": "agents/genshin/cyno/AGENTS.md",
+    "avatar_png": "agents/genshin/cyno/avatar.png",
+    "motion_dir": "agents/genshin/cyno/motion/",
+    "motion_spec": "agents/genshin/cyno/motion-spec.json"
+  },
+  {
+    "id": "faruzan",
+    "team": "genshin",
+    "roles": [
+      "researcher",
+      "designer"
+    ],
+    "persona": "agents/genshin/faruzan/AGENTS.md",
+    "avatar_png": "agents/genshin/faruzan/avatar.png",
+    "motion_dir": "agents/genshin/faruzan/motion/",
+    "motion_spec": "agents/genshin/faruzan/motion-spec.json"
+  },
+  {
+    "id": "furina",
+    "team": "genshin",
+    "roles": [
+      "lead",
+      "designer"
+    ],
+    "persona": "agents/genshin/furina/AGENTS.md",
+    "avatar_png": "agents/genshin/furina/avatar.png",
+    "motion_dir": "agents/genshin/furina/motion/",
+    "motion_spec": "agents/genshin/furina/motion-spec.json"
+  },
+  {
+    "id": "ganyu",
+    "team": "genshin",
+    "roles": [
+      "deliverer"
+    ],
+    "persona": "agents/genshin/ganyu/AGENTS.md",
+    "avatar_png": "agents/genshin/ganyu/avatar.png",
+    "motion_dir": "agents/genshin/ganyu/motion/",
+    "motion_spec": "agents/genshin/ganyu/motion-spec.json"
+  },
+  {
+    "id": "kaveh",
+    "team": "genshin",
+    "roles": [
+      "designer",
+      "builder"
+    ],
+    "persona": "agents/genshin/kaveh/AGENTS.md",
+    "avatar_png": "agents/genshin/kaveh/avatar.png",
+    "motion_dir": "agents/genshin/kaveh/motion/",
+    "motion_spec": "agents/genshin/kaveh/motion-spec.json"
+  },
+  {
+    "id": "lisa",
+    "team": "genshin",
+    "roles": [
+      "researcher",
+      "builder"
+    ],
+    "persona": "agents/genshin/lisa/AGENTS.md",
+    "avatar_png": "agents/genshin/lisa/avatar.png",
+    "motion_dir": "agents/genshin/lisa/motion/",
+    "motion_spec": "agents/genshin/lisa/motion-spec.json"
+  },
+  {
+    "id": "nahida",
+    "team": "genshin",
+    "roles": [
+      "builder",
+      "researcher"
+    ],
+    "persona": "agents/genshin/nahida/AGENTS.md",
+    "avatar_png": "agents/genshin/nahida/avatar.png",
+    "motion_dir": "agents/genshin/nahida/motion/",
+    "motion_spec": "agents/genshin/nahida/motion-spec.json"
+  },
+  {
+    "id": "neuvillette",
+    "team": "genshin",
+    "roles": [
+      "judge"
+    ],
+    "persona": "agents/genshin/neuvillette/AGENTS.md",
+    "avatar_png": "agents/genshin/neuvillette/avatar.png",
+    "motion_dir": "agents/genshin/neuvillette/motion/",
+    "motion_spec": "agents/genshin/neuvillette/motion-spec.json"
+  },
+  {
+    "id": "nilou",
+    "team": "genshin",
+    "roles": [
+      "designer"
+    ],
+    "persona": "agents/genshin/nilou/AGENTS.md",
+    "avatar_png": "agents/genshin/nilou/avatar.png",
+    "motion_dir": "agents/genshin/nilou/motion/",
+    "motion_spec": "agents/genshin/nilou/motion-spec.json"
+  },
+  {
+    "id": "sucrose",
+    "team": "genshin",
+    "roles": [
+      "researcher"
+    ],
+    "persona": "agents/genshin/sucrose/AGENTS.md",
+    "avatar_png": "agents/genshin/sucrose/avatar.png",
+    "motion_dir": "agents/genshin/sucrose/motion/",
+    "motion_spec": "agents/genshin/sucrose/motion-spec.json"
+  },
+  {
+    "id": "xianyun",
+    "team": "genshin",
+    "roles": [
+      "builder",
+      "designer"
+    ],
+    "persona": "agents/genshin/xianyun/AGENTS.md",
+    "avatar_png": "agents/genshin/xianyun/avatar.png",
+    "motion_dir": "agents/genshin/xianyun/motion/",
+    "motion_spec": "agents/genshin/xianyun/motion-spec.json"
+  },
+  {
+    "id": "xiao",
+    "team": "genshin",
+    "roles": [
+      "judge"
+    ],
+    "persona": "agents/genshin/xiao/AGENTS.md",
+    "avatar_png": "agents/genshin/xiao/avatar.png",
+    "motion_dir": "agents/genshin/xiao/motion/",
+    "motion_spec": "agents/genshin/xiao/motion-spec.json"
+  },
+  {
+    "id": "yelan",
+    "team": "genshin",
+    "roles": [
+      "researcher"
+    ],
+    "persona": "agents/genshin/yelan/AGENTS.md",
+    "avatar_png": "agents/genshin/yelan/avatar.png",
+    "motion_dir": "agents/genshin/yelan/motion/",
+    "motion_spec": "agents/genshin/yelan/motion-spec.json"
+  },
+  {
+    "id": "zhongli",
+    "team": "genshin",
+    "roles": [
+      "builder",
+      "judge"
+    ],
+    "persona": "agents/genshin/zhongli/AGENTS.md",
+    "avatar_png": "agents/genshin/zhongli/avatar.png",
+    "motion_dir": "agents/genshin/zhongli/motion/",
+    "motion_spec": "agents/genshin/zhongli/motion-spec.json"
+  }
+]

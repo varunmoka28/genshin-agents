@@ -1,0 +1,1 @@
+Genshin Impact is a trademark of HoYoverse / miHoYo. Character artwork and personas in this repository are for non-commercial fan-project and internal harness use; no ownership of character IP is claimed.

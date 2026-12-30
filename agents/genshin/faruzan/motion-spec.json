@@ -1,0 +1,12 @@
+{
+  "character": "faruzan",
+  "roles": [
+    "researcher",
+    "designer"
+  ],
+  "energy": "medium",
+  "pacing": "balanced",
+  "signature_gestures": [],
+  "idle_style": "calm",
+  "notes": "Override per character; InkHop consumes motion-spec + persona to build motion."
+}

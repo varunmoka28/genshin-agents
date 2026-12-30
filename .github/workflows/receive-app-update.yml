@@ -1,0 +1,29 @@
+name: receive-app-update
+on:
+  repository_dispatch:
+    types: [app-repo-updated]
+jobs:
+  bump-pin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.AUTO_UPDATE_TOKEN || secrets.GITHUB_TOKEN }}
+          submodules: recursive
+      - name: Update submodule pin and verify
+        run: |
+          SUB="${{ github.event.client_payload.submodule }}"
+          SHA="${{ github.event.client_payload.sha }}"
+          if [ -n "$SUB" ] && [ -n "$SHA" ] && [ -d "$SUB/.git" -o -f "$SUB/.git" ]; then
+            git -C "$SUB" fetch origin "$SHA"
+            git -C "$SUB" checkout "$SHA"
+            git add "$SUB"
+          fi
+          ./scripts/smoke-check.sh
+      - name: Commit green pin update
+        run: |
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: auto-update app pin after smoke check"
+          git push
